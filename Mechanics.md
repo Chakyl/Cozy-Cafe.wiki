@@ -11,6 +11,20 @@ A cafe needs the following to open:
 - No other open Cafe Managers in a 9x9x9 area centered around the manager
 
 It can be opened once a Minecraft day.
+## Menu Items
+
+### Drinks
+
+### Mains
+Mains are the bread and butter of a cafe, often being priced the highest and earning the most reputation.
+
+Mains that do not have a bowl must be served on a Serving Plate using a Plating Station.
+
+### Desserts
+
+## Dish Washing
+Dirty dishes can be washed by holding right click on a sponge block (in vanilla) or a modded sink. It is controlled using the tag `#cozycafe:cleans_dishes`.
+
 ## Reputation (Stars)
 Reputation is the star system in Cozy Cafe. Each star is worth 1000 points of reputation. It determines a few things:
 - How many menu items are required to open (Configurable, 3 per star by default)
