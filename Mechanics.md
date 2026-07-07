@@ -1,12 +1,14 @@
 
 ## Basic Setup
 A cafe is designated by a Cafe Manager, and the working area of that cafe is based off the opposite side of the screen:
+
 <img width="479" height="382" alt="image" src="https://github.com/user-attachments/assets/1c1a6e3d-5011-4333-92cb-e96743a57791" />
 
 A cafe needs the following to open:
 - At least 3 items on the menu
 - At least one Cafe Menu block in the working area
 - A linked Cafe Sign block for customers to spawn. This does not need to be placed in the working area of the cafe.
+- No other open Cafe Managers in a 9x9x9 area centered around the manager
 
 It can be opened once a Minecraft day.
 ## Reputation (Stars)
@@ -51,4 +53,5 @@ The working area of the Cafe depends on the amount of stars it has. It can be vi
 | 2      | 7x3 x10 (210 blocks)|
 | 1      | 5x3x 8 (120 blocks)        |
 | 0      | 3x3x6 (54 blocks)        |
+
 The Cafe Manager is always treated as the center of the width dimension.
