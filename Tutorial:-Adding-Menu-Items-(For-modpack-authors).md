@@ -8,7 +8,7 @@ Before you ready the rest of this tutorial, you should have a basic understand o
   - Guided tutorial: https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack
 - If you're making a ton of custom menu items, a datagen system will make writing the json less tedious.
 
-Cozy Cafe comes with some mod support by default, which can be found here: https://github.com/Chakyl/Cozy-Cafe/tree/main/src/main/resources/data/cozycafe/menu. This is also a good plac3e to find examples!
+Cozy Cafe comes with some mod support by default, which can be found here: https://github.com/Chakyl/Cozy-Cafe/tree/main/src/main/resources/data/cozycafe/menu. This is also a good place to find examples!
 ## Defining a menu item
 Before anything else, you must define the menu item in the directory `cozy_cafe\menu`. 
 
