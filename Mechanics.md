@@ -14,13 +14,20 @@ It can be opened once a Minecraft day.
 ## Menu Items
 
 ### Drinks
+Drinks are served at the start of the meal. If a bottle is used in the recipe, an empty one will be dropped on the floor when a customer is finished.
+
+Every customer will order a drink if there's at least one on the menu.
 
 ### Mains
 Mains are the bread and butter of a cafe, often being priced the highest and earning the most reputation.
 
-Mains that do not have a bowl must be served on a Serving Plate using a Plating Station.
+Mains that do not have a bowl must be served on a Serving Plate using a Plating Station. A dirty dish will be placed on the table when the customer is done eating that must be cleared before a new customer will sit down at the table.
 
+If a bottle is used in the recipe, an empty one will be dropped on the floor when a customer is finished.
 ### Desserts
+Desserts are the final part of the meal, and customers will have a chance to order them (50% by default) unless the menu **only** has desserts.
+
+Desserts do not need to be served on plates.
 
 ## Dish Washing
 Dirty dishes can be washed by holding right click on a sponge block (in vanilla) or a modded sink. It is controlled using the tag `#cozycafe:cleans_dishes`.
