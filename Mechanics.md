@@ -20,7 +20,9 @@ It is earned every time you server a dish, with the amount depending on what typ
 | Drink   | 2           |
 | Main    | 10          |
 | Dessert | 4           |
+
  Fast service will also multiply reputation. This is based off the configured maximum wait time, which by default is 50 seconds:
+
 | Wait time % | Multiplier |
 | ------- | ----------- |
 | <5%     | x2          |
