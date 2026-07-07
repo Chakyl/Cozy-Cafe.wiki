@@ -1,4 +1,3 @@
-
 ## Basic Setup
 A cafe is designated by a Cafe Manager, and the working area of that cafe is based off the opposite side of the screen:
 
