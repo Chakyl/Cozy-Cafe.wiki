@@ -2,6 +2,7 @@
 ## Basic Setup
 A cafe is designated by a Cafe Manager, and the working area of that cafe is based off the opposite side of the screen:
 <img width="479" height="382" alt="image" src="https://github.com/user-attachments/assets/1c1a6e3d-5011-4333-92cb-e96743a57791" />
+
 A cafe needs the following to open:
 - At least 3 items on the menu
 - At least one Cafe Menu block in the working area
