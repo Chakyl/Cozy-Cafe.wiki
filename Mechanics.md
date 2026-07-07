@@ -42,11 +42,12 @@ Reputation is decreased only by customers leaving due to waiting too long, with 
 The working area of the Cafe depends on the amount of stars it has. It can be viewed in-game using the button in the bottom right of the Cafe Manager block.
 <img width="529" height="461" alt="image" src="https://github.com/user-attachments/assets/2c43bbff-b972-4416-8108-cf0243fc3a93" />
 
-| Stars  | Cafe Max Size|
+| Stars  | Cafe Size (WxHxD)|
 | ------ | -------- |
-| 5      | 8        |
-| 4      | 4        |
-| 3      | 2        |
-| 2      | 2        |
-| 1      | 2        |
-| 0      | 2        |
+| 5      | 13x5x16 (1,040 blocks)|
+| 4      | 11x5x14 (770 blocks)        |
+| 3      | 9x4x12 (432 blocks)        |
+| 2      | 7x3 x10 (210 blocks)|
+| 1      | 5x3x 8 (120 blocks)        |
+| 0      | 3x3x6 (54 blocks)        |
+The Cafe Manager is always treated as the center of the width dimension.
