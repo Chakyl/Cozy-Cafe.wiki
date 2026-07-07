@@ -43,6 +43,7 @@ This is added before service multipliers.
 Reputation is decreased only by customers leaving due to waiting too long, with a flat 50 point decrease.
 ## Cafe Size
 The working area of the Cafe depends on the amount of stars it has. It can be viewed in-game using the button in the bottom right of the Cafe Manager block.
+
 <img width="529" height="461" alt="image" src="https://github.com/user-attachments/assets/2c43bbff-b972-4416-8108-cf0243fc3a93" />
 
 | Stars  | Cafe Size (WxHxD)|
