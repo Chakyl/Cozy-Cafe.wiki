@@ -1,6 +1,13 @@
+
+## Basic Setup
+A cafe is designated by a Cafe Manager, and the working area of that cafe is based off the opposite side of the screen:
 <img width="479" height="382" alt="image" src="https://github.com/user-attachments/assets/1c1a6e3d-5011-4333-92cb-e96743a57791" />
+A cafe needs the following to open:
+- At least 3 items on the menu
+- At least one Cafe Menu block in the working area
+- A linked Cafe Sign block for customers to spawn. This does not need to be placed in the working area of the cafe.
 
-
+It can be opened once a Minecraft day.
 ## Reputation (Stars)
 Reputation is the star system in Cozy Cafe. Each star is worth 1000 points of reputation. It determines a few things:
 - How many menu items are required to open (Configurable, 3 per star by default)
@@ -27,6 +34,8 @@ If the quality food mod is installed, an additional amount of reputation is earn
 | Gold    | 4        |
 | Iron    | 2        |
 This is added before service multipliers.
+
+Reputation is decreased only by customers leaving due to waiting too long, with a flat 50 point decrease.
 ## Cafe Size
 <img width="529" height="461" alt="image" src="https://github.com/user-attachments/assets/2c43bbff-b972-4416-8108-cf0243fc3a93" />
 
