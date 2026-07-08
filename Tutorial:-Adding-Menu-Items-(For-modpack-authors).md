@@ -17,6 +17,7 @@ Inside of `yourfooditem.json`, add the following:
 {
 	"item": "yourmod:yourfooditem",
 	"category": "main",
+        "mult_attribute": "shippingbin:crop_sell_multiplier",
 	"price": 1,
         "bowl_food": false,
         "bottle_drink": false,
@@ -26,7 +27,8 @@ Inside of `yourfooditem.json`, add the following:
 ```
 - `item` - Id of the menu item
 - `category`("`drink`",`"main"`, `"dessert"`) - What category the menu item is
-- `price` - How much the dish sells for. Tips are based off this value
+- `mult_attribute` - Multiplier for price via player attributes. Cozy Cafe does not register any player attributes, so you'll need to handle that yourself.
+- `price` - How much the dish sells for. Tips are based off this value. If this is not passed, prices will be automatically defined based on nutrition and saturation values if they exist.
 - `bowl_food` - Determines if the main is a bowl food. Normally automatically set based on if its a `BowlFoodItem` or its remaining crafting item. Can be manually set if that doesn't work/is not wanted
 - `bottle_drink` - Determines if the drink drops a bottle on consumption. Not automatically set!
 - `themes` - Array of themes the menu item has. Can use any single word description, all lowercase. Currently unimplemented.
