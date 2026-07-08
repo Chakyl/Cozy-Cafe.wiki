@@ -15,14 +15,14 @@ Before anything else, you must define the menu item in the directory `cozy_cafe\
 Inside of `yourfooditem.json`, add the following:
 ```json
 {
-	"item": "yourmod:yourfooditem",
-	"category": "main",
-        "mult_attribute": "shippingbin:crop_sell_multiplier",
-	"price": 1,
-        "bowl_food": false,
-        "bottle_drink": false,
-	"flavors": ["vegan", "hot", "light"],
-	"themes": ["casual"]
+  "item": "yourmod:yourfooditem",
+  "category": "main",
+  "mult_attribute": "shippingbin:crop_sell_multiplier",
+  "price": 1,
+  "bowl_food": false,
+  "bottle_drink": false,
+  "flavors": ["vegan", "hot", "light"],
+  "themes": ["casual"]
 }
 ```
 - `item` - Id of the menu item
