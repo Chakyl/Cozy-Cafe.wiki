@@ -1,5 +1,5 @@
 # Introduction & Prerequisites 
-Cozy Cafe is data-driven, and each shop is created with Json files! This is best used for Modpack developers who want to add lots of different menu items for their packs.
+Cozy Cafe is data-driven, and each menu item can be customized with Json files! This is best used for Modpack developers who want to add lots of different menu items for their packs.
 
 Before you ready the rest of this tutorial, you should have a basic understand of these things:
 - Data packs and how to load them: https://minecraft.wiki/w/Data_pack
