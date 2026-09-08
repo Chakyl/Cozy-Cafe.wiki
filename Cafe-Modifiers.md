@@ -7,7 +7,7 @@ Cafe Modifiers are properties that can influence how your cafe behaves. They can
 
 ## Custom modifiers
 
-If you are a modpack developer, you can register custom modifiers for cafe players!
+If you are a modpack developer, you can register custom modifiers for cafe players! Any number of fields can be added to a given multiplier:
 
 ```json
 {
