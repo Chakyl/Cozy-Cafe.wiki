@@ -38,15 +38,15 @@ If you are a modpack developer, you can register custom modifiers for cafe playe
 - `modifier_name` - Name of the modifier for organization
 - `flavors_impacted` - What [flavors ](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier will affect. If not included, it will affect all flavors
 - `themes_impacted` - What [themes](https://github.com/Chakyl/Cozy-Cafe/wiki/Themes) the modifier will affect. If not included, it will affect all themes. Does nothing if modifier is in a theme.
-## Number modifiers
-Number modifiers are expressed using two fields: `value` and `action`. `action` can be set to either `"add"` or `"multiply"`. 
+## Arithmetic modifiers
+Arithmetic modifiers are expressed using two fields: `value` and `action`. `action` can be set to either `"add"` or `"multiply"`. 
 ```json
   "tip": {
     "value": 20,
     "action": "add"
   }
 ```
-In this case, 20 value will be added to the tip.
+In this case, 20 value will be added to the tip. `"value"` supports negative numbers, so subtracting value can be done by combining a negative number with `"add"`
 
 - `tip` - Affects the tip after serving, before bonuses such as speed are applied.
 - `price` - Affects the base price of the diesh, before tips or bonuses are applied.
