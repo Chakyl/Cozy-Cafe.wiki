@@ -1,1 +1,1 @@
-**The Themes system is WIP and not published yet!**
+**The Theme system is WIP and not published yet and is currently restricted to 1.21.1**
