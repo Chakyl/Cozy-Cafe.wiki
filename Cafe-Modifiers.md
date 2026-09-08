@@ -17,8 +17,8 @@ If you are a modpack developer, you can register custom modifiers for cafe playe
   "flavors_impacted": ["seafood", "hot"],
   "themes_impacted": ["fancy"],
   "tip": {
-    "value": 0.25,
-    "action": "multiply"
+    "value": 20,
+    "action": "add"
   },
   "price": {
     "value": 2,
@@ -34,12 +34,21 @@ If you are a modpack developer, you can register custom modifiers for cafe playe
   }
 }
 ```
+## Main Modifiers
 - `modifier_name` - Name of the modifier for organization
-- `flavors_impacted` - What flavors the modifier will affect. If not included, it will affect all flavors
-- `themes_impacted` - What [themes](https://github.com/Chakyl/Cozy-Cafe/wiki/Themes) the modifier will affect. If not included, it will affect all flavors
-- `mult_attribute` - Multiplier for price via player attributes. Cozy Cafe does not register any player attributes, so you'll need to handle that yourself.
-- `price` - How much the dish sells for. Tips are based off this value. If this is not passed, prices will be automatically defined based on nutrition and saturation values if they exist.
-- `bowl_food` - Determines if the main is a bowl food. Normally automatically set based on if its a `BowlFoodItem` or its remaining crafting item. Can be manually set if that doesn't work/is not wanted
-- `bottle_drink` - Determines if the drink drops a bottle on consumption. Not automatically set!
-- `themes` - Array of themes the menu item has. Can use any single word description, all lowercase. Currently unimplemented.
-- `flavors` - Array of flavors the menu item has. Can use any single word description, all lowercase. Currently unimplemented.
+- `flavors_impacted` - What [flavors ](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier will affect. If not included, it will affect all flavors
+- `themes_impacted` - What [themes](https://github.com/Chakyl/Cozy-Cafe/wiki/Themes) the modifier will affect. If not included, it will affect all themes. Does nothing if modifier is in a theme.
+## Number multipliers
+Number multipliers are expressed using two fields: `value` and `action`. `action` can be set to either `"add"` or `"multiply"`. 
+```json
+  "tip": {
+    "value": 20,
+    "action": "add"
+  }
+```
+In this case, 20 value will be added to the tip.
+
+- `tip` - Affects the tip after serving, before bonuses such as speed are applied.
+- `price` - Affects the base price of the diesh, before tips or bonuses are applied.
+- `patience` - Customer patience in ticks. Float values for multiply lower than `1.0` will reduce patience (make customers wait less time).
+- `customer_impact` - Determines how many customers will come to the cafe a day. 
