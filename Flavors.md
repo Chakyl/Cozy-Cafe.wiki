@@ -1,0 +1,1 @@
+**The Flavors system is WIP and not published yet and is currently restricted to 1.21.1**
