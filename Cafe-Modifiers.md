@@ -46,7 +46,7 @@ Arithmetic modifiers are expressed using two fields: `value` and `action`. `acti
     "action": "add"
   }
 ```
-In this case, 20 value will be added to the tip. `"value"` supports negative numbers, so subtracting value can be done by combining a negative number with `"add"`
+In this case, 20 value will be added to the tip. `"value"` supports negative numbers, so subtracting value can be done by combining a negative number with `"add"`.
 
 - `tip` - Affects the tip after serving, before bonuses such as speed are applied.
 - `price` - Affects the base price of the diesh, before tips or bonuses are applied.
