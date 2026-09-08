@@ -38,8 +38,8 @@ If you are a modpack developer, you can register custom modifiers for cafe playe
 - `modifier_name` - Name of the modifier for organization
 - `flavors_impacted` - What [flavors ](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier will affect. If not included, it will affect all flavors
 - `themes_impacted` - What [themes](https://github.com/Chakyl/Cozy-Cafe/wiki/Themes) the modifier will affect. If not included, it will affect all themes. Does nothing if modifier is in a theme.
-## Number multipliers
-Number multipliers are expressed using two fields: `value` and `action`. `action` can be set to either `"add"` or `"multiply"`. 
+## Number modifiers
+Number modifiers are expressed using two fields: `value` and `action`. `action` can be set to either `"add"` or `"multiply"`. 
 ```json
   "tip": {
     "value": 20,
