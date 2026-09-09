@@ -11,6 +11,7 @@ The following themes are included in the mod by default. Modpack developers have
 - **Metallic**
 - **Sweet**
 - **Fruity**
+- **Coffee**
 - **Bread**
 - **Chocolate**
 - **Alcoholic**
