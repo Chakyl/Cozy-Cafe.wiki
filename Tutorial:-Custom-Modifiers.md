@@ -21,7 +21,6 @@ Inside of `modifier_id.json`, add the following:
     "translate": "theme.cozycafe.modifer_name"
   },
   "flavors_impacted": ["seafood", "hot"],
-  "themes_impacted": ["fancy"],
   "tip": {
     "value": 20,
     "action": "add"
