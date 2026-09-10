@@ -17,6 +17,7 @@ Inside of `theme_id.json`, add the following:
 ```json
 {
   "theme_id": "bakery",
+  "min_decor_items": 10,
   "theme_name": {
     "translate": "theme.cozycafe.bakery"
   },
@@ -59,5 +60,6 @@ Inside of `theme_id.json`, add the following:
 ```
 - `theme_id` - Unique id of the theme
 - `modifier_name` - Name of the theme for the player
+- `min_decor_items` - How many decor items with this theme are needed in order to be considered as a theme.
 - `flavors_impacted` - What [flavors](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier supports. Menu items that don't match the theme are worth half! If not included, it will affect all flavors
 - `modifier` - The main modifier of the theme, calculated after all other modifiers. It's best if these are impactful multipliers. See the [modifier tutorial](https://github.com/Chakyl/Cozy-Cafe/wiki/Tutorial:-Custom-Modifiers) for more info.
