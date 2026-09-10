@@ -1,60 +1,63 @@
 # Introduction & Prerequisites 
-Like menu items, modifiers are data driven and can be customized or added to! This is best used for Modpack developers who want to add lots of different decor items for their packs.
+Like menu items, themes are data driven and can be customized or added to! This is best used for Modpack developers who want to add lots of different themes to their pack.
 
 Before you ready the rest of this tutorial, you should have a basic understand of these things:
 - Data packs and how to load them: https://minecraft.wiki/w/Data_pack
   - Guided tutorial: https://minecraft.wiki/w/Tutorial:Creating_a_data_pack
 - Resource packs and how to load them: https://minecraft.wiki/w/Resource_pack
   - Guided tutorial: https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack
-- If you're making a ton of custom menu items, a datagen system will make writing the json less tedious.
+- If you're making a ton of themes, a datagen system will make writing the json less tedious.
 
-Cozy Cafe comes with some modifiers by default, which can be found here: https://github.com/Chakyl/Cozy-Cafe/tree/main/src/main/resources/data/cozycafe/modifier. This is also a good place to find examples!
+Cozy Cafe comes with some themes by default, which can be found here: https://github.com/Chakyl/Cozy-Cafe/tree/main/src/main/resources/data/cozycafe/theme. This is also a good place to find examples!
 ## Defining a menu item
-Before anything else, you must define the menu item in the directory `cozy_cafe\modifier`. 
+Before anything else, you must define the menu item in the directory `cozy_cafe\theme`. 
 
-Inside of `modifier_id.json`, add the following:
+Inside of `theme_id.json`, add the following:
 
 ```json
 {
-  "modifier_id": "modifier_id"
-  "modifier_name": {
-    "translate": "theme.cozycafe.modifer_name"
+  "theme_id": "bakery",
+  "theme_name": {
+    "translate": "theme.cozycafe.bakery"
   },
-  "flavors_impacted": ["seafood", "hot"],
-  "themes_impacted": ["fancy"],
-  "tip": {
-    "value": 20,
-    "action": "add"
+  "flavors_impacted": [
+    "bread",
+    "chocolate",
+    "sweet",
+    "coffee"
+  ],
+  "modifier": {
+    "modifier_id": "bakery",
+    "modifier_name": {
+      "translate": "theme.cozycafe.bakery"
+    },
+    "flavors_impacted": [
+      "bread",
+      "chocolate",
+      "sweet",
+      "coffee"
+    ],
+    "modifier_icon": "minecraft:bread",
+    "type": "theme",
+    "modifier_actions": {
+      "tip": {
+        "value": 1.25,
+        "action": "multiply"
+      },
+      "patience": {
+        "value": 1.2,
+        "action": "multiply"
+      },
+      "customer_impact": {
+        "value": 1.5,
+        "action": "multiply"
+      }
+    }
   },
-  "price": {
-    "value": 2,
-    "action": "multiply"
-  },
-  "patience": {
-    "value": 0.75,
-    "action": "multiply"
-  },
-  "customer_impact": {
-    "value": 0.75,
-    "action": "multiply"
-  }
+  "min_decor_items": 10
 }
 ```
-### Main Modifiers
-- `modifier_name` - Name of the modifier for organization
-- `flavors_impacted` - What [flavors ](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier will affect. If not included, it will affect all flavors
-
-### Arithmetic modifiers
-Arithmetic modifiers are expressed using two fields: `value` and `action`. `action` can be set to either `"add"` or `"multiply"`. 
-```json
-  "tip": {
-    "value": 20,
-    "action": "add"
-  }
-```
-In this case, 20 value will be added to the tip. `"value"` supports negative numbers, so subtracting value can be done by combining a negative number with `"add"`.
-
-- `tip` - Affects the tip after serving, before bonuses such as speed are applied.
-- `price` - Affects the base price of the diesh, before tips or bonuses are applied.
-- `patience` - Customer patience in ticks. Float values for multiply lower than `1.0` will reduce patience (make customers wait less time).
-- `customer_impact` - Determines how many customers will come to the cafe a day. 
+- `theme_id` - Unique id of the theme
+- `modifier_name` - Name of the theme for the player
+- `flavors_impacted` - What [flavors](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier supports. Menu items that don't match the theme are worth half! If not included, it will affect all flavors
+- `modifier` - The main modifier of the theme, calculated after all other modifiers. It's best if these are impactful multipliers. See the [modifier tutorial](https://github.com/Chakyl/Cozy-Cafe/wiki/Tutorial:-Custom-Modifiers) for more info.
