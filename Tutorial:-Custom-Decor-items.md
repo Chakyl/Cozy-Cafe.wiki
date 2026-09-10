@@ -39,6 +39,7 @@ Decor blocks are defined in the data map block file `cozy_cafe\data_maps\block\c
         }
       ]
     }
+  }
 }
 ```
 - `max_usages` - How many times this decor item will appears before it stops working. Defaults to 3. Keep this low to prevent decor spam!
