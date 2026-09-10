@@ -41,6 +41,7 @@ Inside of `modifier_id.json`, add the following:
 }
 ```
 ### Main Modifiers
+- `modifier_id` - Unique id of the modifier
 - `modifier_name` - Name of the modifier for organization
 - `flavors_impacted` - What [flavors ](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the modifier will affect. If not included, it will affect all flavors
 
