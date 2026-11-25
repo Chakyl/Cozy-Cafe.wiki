@@ -4,7 +4,7 @@ Cozy Cafe has several events for mod and modpack devs to hook into for custom be
 - CafeClosedEvent
 - CafeOpenedEvent
 
-
+If you're a mod developer, you can use these events directly. If you're a modpack developer, [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) can access these events using `NativeEvents`.
 ## KubeJs
 ### DishServedEvent
 Whenever a dish is served, the DishServedEvent emit a player, [CafeManagerBlockEntity](https://github.com/Chakyl/Cozy-Cafe/blob/1.21.1/src/main/java/io/github/chakyl/cozycafe/blockentities/CafeManagerBlockEntity.java), the served itemStack, and how much the player earned from the serve.
