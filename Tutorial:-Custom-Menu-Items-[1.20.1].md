@@ -20,9 +20,7 @@ Inside of `yourfooditem.json`, add the following:
   "mult_attribute": "shippingbin:crop_sell_multiplier",
   "price": 1,
   "bowl_food": false,
-  "bottle_drink": false,
-  "flavors": ["vegan", "hot", "light"],
-  "themes": ["casual"]
+  "bottle_drink": false
 }
 ```
 - `item` - Id of the menu item
@@ -31,5 +29,3 @@ Inside of `yourfooditem.json`, add the following:
 - `price` - How much the dish sells for. Tips are based off this value. If this is not passed, prices will be automatically defined based on nutrition and saturation values if they exist.
 - `bowl_food` - Determines if the main is a bowl food. Normally automatically set based on if its a `BowlFoodItem` or its remaining crafting item. Can be manually set if that doesn't work/is not wanted
 - `bottle_drink` - Determines if the drink drops a bottle on consumption. Not automatically set!
-- `themes` - Array of [themes](https://github.com/Chakyl/Cozy-Cafe/wiki/Themes) the menu item has. Can use any single word description, all lowercase. 
-- `flavors` - Array of [flavors](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the menu item has. Can use any single word description, all lowercase.
