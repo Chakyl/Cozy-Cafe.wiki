@@ -12,18 +12,16 @@ Whenever a dish is served, the DishServedEvent emit a player, [CafeManagerBlockE
 const $DishServedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.DishServedEvent')
 
 NativeEvents.onEvent($DishServedEvent, (event) => {
-NativeEvents.onEvent($DishServedEvent, event => {
     let player = event.player
     let cafeManagerBlockEntity = event.cafeManagerBlockEntity
     let dish = event.dish
-    let moneyEarned = event.moneyEarned;
+    let moneyEarned = event.moneyEarned
 
     if (player) {
         player.tell(`Served dish: ${dish} at ${cafeManagerBlockEntity.getCafeName()} for ${moneyEarned}. Reputation: ${cafeManagerBlockEntity.getReputation()}`)
     }
 })
-})
-``
+```
 ### CafeOpened/CafeClosedEvent
 The open and closed events emit a player and [CafeManagerBlockEntity](https://github.com/Chakyl/Cozy-Cafe/blob/1.21.1/src/main/java/io/github/chakyl/cozycafe/blockentities/CafeManagerBlockEntity.java).
 ```js
