@@ -1,0 +1,50 @@
+Cozy Cafe has several events for mod and modpack devs to hook into for custom behavior.
+
+- DishServedEvent
+- CafeClosedEvent
+- CafeOpenedEvent
+
+
+## KubeJs
+### DishServedEvent
+Whenever a dish is served, the DishServedEvent emit a player, [CafeManagerBlockEntity](https://github.com/Chakyl/Cozy-Cafe/blob/1.21.1/src/main/java/io/github/chakyl/cozycafe/blockentities/CafeManagerBlockEntity.java), the served itemStack, and how much the player earned from the serve.
+```js
+const $DishServedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.DishServedEvent')
+
+NativeEvents.onEvent($DishServedEvent, (event) => {
+NativeEvents.onEvent($DishServedEvent, event => {
+    let player = event.player
+    let cafeManagerBlockEntity = event.cafeManagerBlockEntity
+    let dish = event.dish
+    let moneyEarned = event.moneyEarned;
+
+    if (player) {
+        player.tell(`Served dish: ${dish} at ${cafeManagerBlockEntity.getCafeName()} for ${moneyEarned}. Reputation: ${cafeManagerBlockEntity.getReputation()}`)
+    }
+})
+})
+``
+### CafeOpened/CafeClosedEvent
+The open and closed events emit a player and [CafeManagerBlockEntity](https://github.com/Chakyl/Cozy-Cafe/blob/1.21.1/src/main/java/io/github/chakyl/cozycafe/blockentities/CafeManagerBlockEntity.java).
+```js
+const $CafeOpenedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.CafeOpenedEvent')
+const $CafeClosedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.CafeClosedEvent')
+
+NativeEvents.onEvent($CafeOpenedEvent, (event) => {
+    let player = event.player
+    let cafeManagerBlockEntity = event.cafeManagerBlockEntity
+
+    if (player) {
+        player.tell(`Opened Cafe: ${cafeManagerBlockEntity.getCafeName()}. Reputation: ${cafeManagerBlockEntity.getReputation()}`)
+    }
+})
+
+NativeEvents.onEvent($CafeOpenedEvent, event => {
+    let player = event.player
+    let cafeManagerBlockEntity = event.cafeManagerBlockEntity
+
+    if (player) {
+        player.tell(`Closed Cafe: ${cafeManagerBlockEntity.getCafeName()}. Reputation: ${cafeManagerBlockEntity.getReputation()}`)
+    }
+})
+``
