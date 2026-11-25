@@ -9,6 +9,7 @@ If you're a mod developer, you can use these events directly. If you're a modpac
 ### DishServedEvent
 Whenever a dish is served, the DishServedEvent emit a player, [CafeManagerBlockEntity](https://github.com/Chakyl/Cozy-Cafe/blob/1.21.1/src/main/java/io/github/chakyl/cozycafe/blockentities/CafeManagerBlockEntity.java), the served itemStack, and how much the player earned from the serve.
 ```js
+// in kubejs/server_scriptes/scriptFile.js
 const $DishServedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.DishServedEvent')
 
 NativeEvents.onEvent($DishServedEvent, (event) => {
@@ -25,6 +26,7 @@ NativeEvents.onEvent($DishServedEvent, (event) => {
 ### CafeOpened/CafeClosedEvent
 The open and closed events emit a player and [CafeManagerBlockEntity](https://github.com/Chakyl/Cozy-Cafe/blob/1.21.1/src/main/java/io/github/chakyl/cozycafe/blockentities/CafeManagerBlockEntity.java).
 ```js
+// in kubejs/server_scriptes/scriptFile.js
 const $CafeOpenedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.CafeOpenedEvent')
 const $CafeClosedEvent = Java.loadClass('io.github.chakyl.cozycafe.modevents.CafeClosedEvent')
 
