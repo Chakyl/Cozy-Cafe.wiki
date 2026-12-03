@@ -6,7 +6,6 @@
 - [Cafe Modifiers](https://github.com/Chakyl/Cozy-Cafe/wiki/Cafe-Modifiers-%5B1.21.1%5D)
 - [Flavors](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors-%5B1.21.1%5D)
 # Modpack Customization
-
 ## NeoForge 1.21.1
 - [Menu Items](https://github.com/Chakyl/Cozy-Cafe/wiki/Tutorial:-Custom-Menu-Items-%5B1.21.1%5D)
 - [Modifiers](https://github.com/Chakyl/Cozy-Cafe/wiki/Tutorial:-Custom-Modifiers-%5B1.21.1%5D)
