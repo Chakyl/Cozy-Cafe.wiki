@@ -10,7 +10,7 @@ Before you ready the rest of this tutorial, you should have a basic understand o
 
 Cozy Cafe comes with some themes by default, which can be found here: https://github.com/Chakyl/Cozy-Cafe/tree/main/src/main/resources/data/cozycafe/theme. This is also a good place to find examples!
 ## Defining a menu item
-Before anything else, you must define the menu item in the directory `cozy_cafe\theme`. 
+Before anything else, you must define the menu item in the directory `cozycafe\theme`. 
 
 Inside of `theme_id.json`, add the following:
 
