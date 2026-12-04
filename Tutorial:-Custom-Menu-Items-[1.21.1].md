@@ -10,7 +10,7 @@ Before you ready the rest of this tutorial, you should have a basic understand o
 
 Cozy Cafe comes with some mod support by default, which can be found here: https://github.com/Chakyl/Cozy-Cafe/tree/main/src/main/resources/data/cozycafe/menu. This is also a good place to find examples!
 ## Defining a menu item
-Before anything else, you must define the menu item in the directory `cozy_cafe\menu`. 
+Before anything else, you must define the menu item in the directory `cozycafe\menu`. 
 
 Inside of `yourfooditem.json`, add the following:
 ```json
