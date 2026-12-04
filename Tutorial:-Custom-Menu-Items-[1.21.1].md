@@ -23,6 +23,8 @@ Inside of `yourfooditem.json`, add the following:
   "price": 1,
   "bowl_food": false,
   "bottle_drink": false,
+  "bowl": "yourmod:yourfooditem",
+  "bottle": "yourmod:yourfooditem",
   "flavors": ["vegan", "hot", "light"],
   "themes": ["casual"]
 }
@@ -35,5 +37,7 @@ Inside of `yourfooditem.json`, add the following:
 - `price` - How much the dish sells for. Tips are based off this value. If this is not passed, prices will be automatically defined based on nutrition and saturation values if they exist.
 - `bowl_food` - Determines if the main is a bowl food. Normally automatically set based on if its a `BowlFoodItem` or its remaining crafting item. Can be manually set if that doesn't work/is not wanted
 - `bottle_drink` - Determines if the drink drops a bottle on consumption. Not automatically set!
+- `bowl` - What bowl item is used (Defaults to vanilla bowl)
+- `bottle` - What bottleitem is used (Defaults to vanilla bottle)
 - `themes` - Array of [themes](https://github.com/Chakyl/Cozy-Cafe/wiki/Themes) the menu item has. Can use any single word description, all lowercase. 
 - `flavors` - Array of [flavors](https://github.com/Chakyl/Cozy-Cafe/wiki/Flavors) the menu item has. Can use any single word description, all lowercase.
